@@ -1,0 +1,20 @@
+# Node / frontend
+node_modules/
+frontend/dist/
+*.local
+
+# Python / backend
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Env & editor
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.log

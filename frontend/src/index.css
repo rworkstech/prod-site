@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+/* Toggle dark mode with a `.dark` class on <html> instead of the media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Theme tokens. Change the accent here to recolor the whole site.
+ * Utilities: bg-accent, text-accent, border-accent, bg-accent-soft, ...
+ */
+:root {
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+}
+
+.dark {
+  --accent: #a5b4fc;
+  --accent-soft: rgb(165 180 252 / 0.1);
+}
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Keep anchored sections clear of the sticky header. */
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-stone-50 text-stone-800 antialiased dark:bg-stone-950 dark:text-stone-300;
+}
+
+::selection {
+  @apply bg-accent text-white dark:text-stone-950;
+}
