@@ -69,6 +69,21 @@ export const profile = {
 
 export const experience: Experience[] = [
   {
+    company: 'Ryas Creation',
+    role: 'Freelance Web Developer',
+    start: 'May 2026',
+    end: 'Present',
+    location: 'Mt. Pleasant, UT',
+    summary:
+      'Building the first website for Ryas Creation, a family-owned custom printing and personalized gifts business run from home, so customers can browse products, order and pay online.',
+    highlights: [
+      'Designed the site from scratch around the brand’s logo colors, with real product photos, a responsive layout and a mobile menu.',
+      'Built product pages with photo galleries, size and color pickers that swap in the matching photo, and per-variant pricing, plus email quotes for fully custom designs.',
+      'Added a shopping bag that persists across visits and Stripe Checkout through a Netlify serverless function that re-prices every item from the catalog on the server, so prices can’t be changed in the browser.',
+    ],
+    skills: ['React', 'TypeScript', 'Vite', 'CSS', 'Stripe', 'Netlify Functions'],
+  },
+  {
     company: 'Snow College',
     role: 'Software Engineer (Paid Capstone)',
     start: 'Aug 2026',
