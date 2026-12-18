@@ -45,13 +45,13 @@ export type SkillGroup = {
 export const profile = {
   name: 'Ricardo Ruiz',
   initials: 'RR',
-  title: 'Software Developer',
+  title: 'Full-Stack Developer',
   location: 'Mt. Pleasant, UT',
   /** Short line under your name in the hero. */
-  tagline: 'I build reliable web applications and enjoy turning messy problems into simple, working software.',
+  tagline: 'I build reliable web applications end to end, from the database and API to the interface, and enjoy turning messy problems into simple, working software.',
   /** A few sentences for the About section. */
   about: [
-    'I am a software developer who loves solving puzzles in cool and unique ways.',
+    'I am a full-stack developer who loves solving puzzles in cool and unique ways.',
     'Right now I am looking for entry-level roles where I can learn from a strong team and contribute from day one.',
   ],
   /** Put your photo in frontend/public (e.g. /headshot.jpg). Leave empty to show your initials. */
