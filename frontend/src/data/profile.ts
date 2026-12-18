@@ -70,7 +70,7 @@ export const profile = {
 export const experience: Experience[] = [
   {
     company: 'Snow College',
-    role: 'Software Developer (Paid Capstone)',
+    role: 'Software Engineer (Paid Capstone)',
     start: 'Aug 2026',
     end: 'Dec 2026',
     summary:
