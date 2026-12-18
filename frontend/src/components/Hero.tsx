@@ -1,5 +1,5 @@
 import { profile } from '../data/profile'
-import { DownloadIcon, MapPinIcon, SocialIcon } from './Icons'
+import { ExternalLinkIcon, MapPinIcon, SocialIcon } from './Icons'
 import { Container } from './ui'
 
 function Avatar() {
@@ -48,11 +48,12 @@ export function Hero() {
               {profile.resumeUrl && (
                 <a
                   href={profile.resumeUrl}
-                  download
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-90 dark:text-stone-950"
                 >
-                  <DownloadIcon width={18} height={18} />
-                  Download resume
+                  <ExternalLinkIcon width={18} height={18} />
+                  View resume
                 </a>
               )}
               <a
