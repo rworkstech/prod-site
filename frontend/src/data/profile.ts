@@ -111,6 +111,18 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/rworkstech/Tron',
     liveUrl: 'http://snow4620-claude.westus3.cloudapp.azure.com:8083/',
   },
+  {
+    name: 'Secure Message Board',
+    description:
+      'An end-to-end encrypted message board. All encryption, decryption and signing happens in the browser with the Web Crypto API, so the server stores only cipher text and public keys and cannot read a message even if it is compromised.',
+    highlights: [
+      'Passwordless accounts: the browser generates RSA-OAEP-3072 and ECDSA P-256 key pairs, keeps the private keys in a passphrase-encrypted key file, and logs in by signing a one-time server challenge.',
+      'Signed direct messages with hybrid encryption (a fresh AES-256-GCM key per message, wrapped with the recipient’s RSA key), plus passphrase messages using PBKDF2 and AES-GCM.',
+      'Hardened FastAPI and PostgreSQL backend: HttpOnly session cookies, a strict Content-Security-Policy, parameterized queries and a least-privilege database role, covered by 341 Vitest and pytest tests.',
+    ],
+    skills: ['React', 'JavaScript', 'Web Crypto API', 'Python', 'FastAPI', 'PostgreSQL', 'Docker'],
+    repoUrl: 'https://github.com/rworkstech/Message-Board',
+  },
 ]
 
 export const education: Education[] = [
