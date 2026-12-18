@@ -53,7 +53,7 @@ export function Hero() {
                   className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-90 dark:text-stone-950"
                 >
                   <ExternalLinkIcon width={18} height={18} />
-                  View resume
+                  Resume
                 </a>
               )}
               <a
