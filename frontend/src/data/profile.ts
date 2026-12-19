@@ -55,7 +55,7 @@ export const profile = {
     'Right now I am looking for entry-level roles where I can learn from a strong team and contribute from day one.',
   ],
   /** Put your photo in frontend/public (e.g. /headshot.jpg). Leave empty to show your initials. */
-  photoUrl: '',
+  photoUrl: '/headshot.jpg',
   /** Put your resume PDF in frontend/public with this exact file name. */
   resumeUrl: '/resume.pdf',
   email: 'rworkstech2003@gmail.com',
